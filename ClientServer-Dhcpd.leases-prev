@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<Leases version="1.0">
+  <Lease mac="08:00:27:40:f2:1b" id="0108002740f21b" network="0.0.0.0" state="acked">
+    <Address value="192.168.200.5"/>
+    <Time issued="1754046215" expiration="600"/>
+  </Lease>
+  <Lease mac="08:00:27:bb:71:ff" id="01080027bb71ff" network="0.0.0.0" state="expired">
+    <Address value="192.168.200.4"/>
+    <Time issued="1753861389" expiration="600"/>
+  </Lease>
+</Leases>

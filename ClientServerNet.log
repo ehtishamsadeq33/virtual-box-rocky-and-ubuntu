@@ -1,0 +1,23 @@
+00:00:00.614235 VirtualBox NAT Network 7.1.10 r169112 win.amd64 (Jun  3 2025 13:11:30) release log
+00:00:00.614238 Log opened 2025-07-29T14:04:40.582656900Z
+00:00:00.614239 Build Type: release
+00:00:00.614243 OS Product: Windows 10
+00:00:00.614247 OS Release: 10.0.19045
+00:00:00.614247 OS Service Pack: 
+00:00:00.752434 DMI Product Name: Dell Precision M3800
+00:00:00.756285 DMI Product Version: A14
+00:00:00.756306 Firmware type: UEFI
+00:00:00.756913 Secure Boot: Enabled
+00:00:00.756925 Host RAM: 16287MB (15.9GB) total, 11142MB (10.8GB) available
+00:00:00.756932 Executable: C:\Program Files\Oracle\VirtualBox\VBoxNetNAT.exe
+00:00:00.756933 Process ID: 15640
+00:00:00.756933 Package type: WINDOWS_64BITS_GENERIC
+00:00:00.756934 Windows Features:
+00:00:00.756935   Core Isolation (Memory Integrity): Not supported
+00:00:00.782107 IPv4 loopback mapping 0: 127.0.0.1=2
+00:00:00.897417 SUP: Opened VMMR0.r0 (C:\Program Files\Oracle\VirtualBox\VMMR0.r0) at 0xXXXXXXXXXXXXXXXX loaded by the native ring-0 loader.
+00:00:00.897438 SUP: windbg> .reload /f C:\Program Files\Oracle\VirtualBox\VMMR0.r0=0xXXXXXXXXXXXXXXXX
+00:00:00.900835 netif NT0: mac 52:54:00:12:35:00
+00:00:00.900852 netif NT0: inet 192.168.200.1 netmask 255.255.255.0
+00:27:35.891136 run: shutdown
+00:27:35.891236 Terminating
